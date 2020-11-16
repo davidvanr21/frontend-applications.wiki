@@ -6,5 +6,5 @@ Today we started our day with a short kick-off college from [Laurens](https://gi
 
 Some research I did for learning the meaning of frameworks and ReactJS:
 - [The meaning of frameworks](https://github.com/davidvanr21/frontend-applications/wiki/The-meaning-of-frameworks)
-- [What does React do?](https://github.com/davidvanr21/frontend-applications/wiki/What-does-React-do%3F)
+- [What does React do? How does it work?](https://github.com/davidvanr21/frontend-applications/wiki/What-does-React-do%3F)
 - [Using React for this project](https://github.com/davidvanr21/frontend-applications/wiki/Using-React-for-this-project)

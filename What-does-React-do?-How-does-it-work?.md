@@ -1,1 +1,60 @@
-<>
+After doing some research about the meaning of frameworks, I still didn't know exactly what it is good for and why I should use it. So Ralf Zonneveld send a course to me about React that I'm going to watch to expend my knowledge about the React framework.
+
+- I've added the chrome extension "React Developer Tools" so I can see if websites are using React. With the tool I can inspect these elements.
+
+## Installing create-react-app
+Within the terminal I can download this by using the following code-line: `sudo nom install -g create-react-app` 
+
+With using the `-g` we made sure that React is installed globally so we can use it in every project we want.
+
+I made a directory where I called the `create-react-app` so it installed React in that place. After that I've set `npm start` and it made a localhost:3000 where React was running on. In my `package.json` I can see the version of the React I installed.
+```js
+    "react": "^17.0.1",
+    "react-dom": "^17.0.1",
+    "react-scripts": "4.0.0",
+```
+This version is more recent then the one that is used in the course, so hopefully this is not a problem. Version used in the course:
+```js
+    "react": "^16.5.2",
+    "react-dom": "^16.5.2",
+    "react-scripts": "2.0.5",
+```
+
+We work in the `src` directory inside the files. 
+
+## Writing my first React lines 🎉 
+
+```js
+// Import React to use the functions
+import React from 'react'
+import ReactDOM from 'react-dom'
+
+
+const title = React.createElement(
+    'h1',
+    {id: 'title', className: 'header'},
+    'Hello World'
+)
+
+ReactDOM.render(
+    //WHAT do we want to render
+    title,
+    //WHERE do we want it to render
+    document.getElementById('root')
+)
+```
+
+Now I'm going to add a style to the title, but I want to keep the code clear and clean. So to do that, I make a separate variable to define this values. This looks almost the same as CSS but it's written within a `JS` file.
+```js
+var style = {
+    backgroundColor: 'orange',
+    color: 'white',
+    fontFamily: 'Arial',
+    fontSize: '3em'
+}
+``` 
+
+To add this style to the title, we can add the `var style` to the style of the element:
+```js
+{id: 'title', className: 'header', style: style},
+```

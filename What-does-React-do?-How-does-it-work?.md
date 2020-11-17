@@ -1,6 +1,8 @@
 After doing some research about the meaning of frameworks, I still didn't know exactly what it is good for and why I should use it. So Ralf Zonneveld send a course to me about React that I'm going to watch to expend my knowledge about the React framework.
 
-- I've added the chrome extension "React Developer Tools" so I can see if websites are using React. With the tool I can inspect these elements.
+# Rea
+
+- I've added the Google Chrome extension "React Developer Tools" so I can see if websites are using React. With the tool I can inspect these elements.
 
 ## Installing create-react-app
 Within the terminal I can download this by using the following code-line: `sudo nom install -g create-react-app` 
@@ -57,4 +59,57 @@ var style = {
 To add this style to the title, we can add the `var style` to the style of the element:
 ```js
 {id: 'title', className: 'header', style: style},
+```
+This is what I've made with the code:
+![reactC-3](https://user-images.githubusercontent.com/50579850/99396419-036b0f80-28e2-11eb-811c-11a5ea57e543.png)
+
+### JSX
+
+With the `React.createElement` it's very easy to make elements en customise them. But let's find out how we can improve these lines of code to a more simplified code.
+Old:
+```js
+const title = React.createElement(
+    'ul',
+    {id: 'title', className: 'header', style: style},
+    React.createElement(
+        'li',
+        {},
+        'item on our list'
+    )
+)
+```
+New:
+As you can see we can use tag-based syntax (like HTML) in the JS file
+```js
+ReactDOM.render(
+    <div style={style}>
+        <h1 id="heading-element">Hello World</h1>
+        <p>We're glad you're here!</p> 
+    </div>,
+    document.getElementById('root')
+)
+```
+
+### Component based structure
+"Component based structure is the reason why React is so populair. We can create an UI by creating and nesting a collection of component." Let's find out what this all means.
+
+> `render()` is one of the most important things within a component because it describes what we want to render the the DOM. Also, all the components need to be **capitalised**.
+
+Using the component-method, we have a whole other code again, but showing the same message:
+```js
+import React from 'react'
+import ReactDOM from 'react-dom'
+
+class Message extends React.Component {
+    render(){
+        return(
+            <div>
+                <h1>Hello World</h1>
+                <p>We're glad you're here!</p>
+            </div>
+        )
+    }
+}
+
+ReactDOM.render(<Message />, document.getElementById('root'))
 ```

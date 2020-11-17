@@ -113,3 +113,33 @@ class Message extends React.Component {
 
 ReactDOM.render(<Message />, document.getElementById('root'))
 ```
+
+### React Props
+We can make the message dynamic by using React Props. The code will then look like:
+```js
+import React from 'react'
+import ReactDOM from 'react-dom'
+
+class Message extends React.Component {
+    render(){
+        return(
+            <div>
+                <h1 style={{color: this.props.color}}>
+                    {this.props.msg}
+                </h1>
+                <p>I'll check back in {this.props.minutes} minutes</p>
+            </div>
+        )
+    }
+}
+
+ReactDOM.render(
+    <Message color="blue" msg="how are you?" minutes={5}/>, 
+    document.getElementById('root')
+)
+```
+This is what we'll see:
+
+![reactC-4](https://user-images.githubusercontent.com/50579850/99402675-e3d7e500-28e9-11eb-97d5-72079d9f9f26.png)
+
+

@@ -143,3 +143,6 @@ This is what we'll see:
 ![reactC-4](https://user-images.githubusercontent.com/50579850/99402675-e3d7e500-28e9-11eb-97d5-72079d9f9f26.png)
 
 
+## Creating a counter
+
+> **Importing elements** does make the code a little bit cleaner. If we import component like this: `import React, { Component } from 'react'`. We can change `React.Component` to just `Component`.

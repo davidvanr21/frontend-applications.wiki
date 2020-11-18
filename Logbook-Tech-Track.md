@@ -2,9 +2,9 @@ Get to know my process by reading my logbook separated for each week.
 
 [Frontend Applications](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#frontend-applications): [Week 6](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-6), [Week 5](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-5)
 
-Frontend Data: [Week 4](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-4), [Week 3](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-3)
+[Frontend Data](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#frontend-data): [Week 4](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-4), [Week 3](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-3)
 
-Functional Programming: [Week 2](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-2), [Week 1](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-1)
+[Functional Programming](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#functional-programming): [Week 2](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-2), [Week 1](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track#week-1)
 
 
 # Frontend Applications

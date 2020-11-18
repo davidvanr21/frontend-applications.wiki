@@ -1,13 +1,14 @@
 Get to know my process by reading my logbook separated for each week.
 
-Frontend Applications: [Week 6](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-6), [Week 5](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-5)
+Frontend Applications: [Week 6](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track/_edit#week-6), [Week 5](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track/_edit#week-5)
 
-Frontend Data: [Week 4](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-4), [Week 3](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-3)
+Frontend Data: [Week 4](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track/_edit#week-4), [Week 3](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track/_edit#week-3)
 
 Functional Programming: [Week 2](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-2), [Week 1](https://github.com/davidvanr21/frontend-applications/wiki/_new#week-1)
 
 
 # Frontend Applications
+## Week 6
 ## Week 5
 ### Wednesday 18 November
 Today I worked out some more exercises from the React-course I'm following. It challenged me in very different aspects and it was very interesting to investigate the working on React. Today I worked out the part from [LINK NOT WORKING YET]() to [LINK NOT WORKING YET](). I noticed that I needed variety again so I started working on my wiki. For Functional Programming, as well as Frontend Data, the grade I got was a 1,0, so I want to have a good plan and clear wiki for the final assessment.

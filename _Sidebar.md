@@ -15,6 +15,6 @@
 
 
 # Process
-[Logbook](https://github.com/davidvanr21/frontend-data/wiki/Logbook)
+[Logbook Tech Track](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track)
 
 [Code Learning](https://github.com/davidvanr21/frontend-data/wiki/Code-Learning)

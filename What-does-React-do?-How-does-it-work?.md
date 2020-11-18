@@ -1,10 +1,19 @@
-After doing some research about the meaning of frameworks, I still didn't know exactly what it is good for and why I should use it. So Ralf Zonneveld send a course to me about React that I'm going to watch to expend my knowledge about the React framework.
+After doing some research about the meaning of frameworks, I still didn't know exactly what it is good for and why I should use it. So Ralf Zonneveld send a [course](https://www.linkedin.com/learning/react-js-essential-training-2018/what-is-react?contextUrn=urn%3Ali%3AlyndaLearningPath%3A593715e0498e9e9be7fb8506) to me about React that I'm going to watch to expend my knowledge about the React framework. 
 
-# Rea
+Navigate easy to the things I've learned with this course:
+- [Kopje 1]()
+- [Kopje 2]()
+- [Kopje 3]()
 
-- I've added the Google Chrome extension "React Developer Tools" so I can see if websites are using React. With the tool I can inspect these elements.
+Beside there great things I've learned by watching the course, I also practised really good with error handling. I've had many errors while writing the code and it was a great challenge for me to read the errors that came up and clear them.
+
+# Become a React Developer
+
+_Well, probably not. But let's try it_ 😄 
 
 ## Installing create-react-app
+First I've added the Google Chrome extension "React Developer Tools" so I can see if websites are using React. With the tool I can inspect these elements.
+
 Within the terminal I can download this by using the following code-line: `sudo nom install -g create-react-app` 
 
 With using the `-g` we made sure that React is installed globally so we can use it in every project we want.
@@ -146,3 +155,166 @@ This is what we'll see:
 ## Creating a counter
 
 > **Importing elements** does make the code a little bit cleaner. If we import component like this: `import React, { Component } from 'react'`. We can change `React.Component` to just `Component`.
+
+Counter code:
+```js
+import React, { Component } from 'react'
+import { render } from 'react-dom'
+
+console.log('File is running');
+
+let sportData = {
+    total: 70,
+    powder: 20,
+    backcountry: 10,
+    goal: 100
+}
+
+class SportDayCounter extends Component {
+    getPercent = decimal => {
+        return decimal * 100 + "%"
+    }
+    
+    calcGoalProgress = (total, goal) => {
+        return this.getPercent(total/goal)
+    }
+
+    render(){
+        const {total, powder, backcountry, goal} = this.props
+        return(
+            <section>
+                <div>
+                    <p>Total days: {total}</p>
+                </div>
+                <div>
+                    <p>Powder days: {powder}</p>
+                </div>
+                <div>
+                    <p>Backcountry days: {backcountry}</p>
+                </div>
+                <div>
+                    <p>Goal: {this.calcGoalProgress(total, goal)}</p>
+                </div>
+            </section>
+        )
+    }
+}
+
+render(
+    <SportDayCounter
+        total={sportData.total} 
+        powder={sportData.powder} 
+        backcountry={sportData.backcountry} 
+        goal={sportData.goal}/>, 
+    document.getElementById('root')
+)
+```
+
+## Component as a function
+We can put the components out of the class to make it a function. Now it gets seperated from the class and you can use it on more places:
+```js
+import React, { Component } from 'react'
+import { render } from 'react-dom'
+
+console.log('File is running');
+
+let sportData = {
+    total: 70,
+    powder: 20,
+    backcountry: 10,
+    goal: 100
+}
+
+const getPercent = decimal => {
+    return decimal * 100 + "%"
+}
+const calcGoalProgress = (total, goal) => {
+    return getPercent(total/goal)
+}
+
+const SportDayCounter = ({total, powder, backcountry, goal}) => {
+    return (
+        <section>
+                <div>
+                    <p>Total days: {total}</p>
+                </div>
+                <div>
+                    <p>Powder days: {powder}</p>
+                </div>
+                <div>
+                    <p>Backcountry days: {backcountry}</p>
+                </div>
+                <div>
+                    <p>Goal: {calcGoalProgress(total, goal)}</p>
+                </div>
+        </section>
+    )
+}
+
+render(
+    <SportDayCounter
+        total={sportData.total} 
+        powder={sportData.powder} 
+        backcountry={sportData.backcountry} 
+        goal={sportData.goal}/>, 
+    document.getElementById('root')
+)
+```
+
+## Compose components
+It's a strong function that we can render a component multiple times. But simply put them two times inside the render call, we'll get an error. So this is not possible:
+```js
+render(
+    <Library />,
+    <Library />,
+    document.getElementById('root')
+)
+```
+
+But this will work:
+```js
+render(
+    <div>
+        <Library />
+        <Library />
+    </div>,
+    document.getElementById('root')
+)
+```
+
+We can also call a component inside another component. With this we can repeat a particular pattern.
+```js
+import React, { Component } from 'react'
+import { render } from 'react-dom'
+
+console.log('File is running');
+
+const Book = ({title, author, pages}) => {
+    return (
+        <section>
+            <h2>{title}</h2>
+            <p>By: {author}</p>
+            <p>Pages: {pages}</p>
+        </section>
+    )
+}
+
+const Library = () => {
+    return (
+        <div>
+            <Book title="Davinci Code" author="Dan Brown" pages={364}/>
+            <Book title="Het Bernini Mysterie" author="Dan Brown" pages={412}/>
+            <Book title="Oorsprong" author="Dan Brown" pages={334}/>
+        </div>
+    )
+}
+
+render(
+    <Library />,
+    document.getElementById('root')
+)
+```
+This code will show this in the browser:
+
+![reactC-5](https://user-images.githubusercontent.com/50579850/99519423-28b75680-2992-11eb-84e0-a3c834d15382.png)
+

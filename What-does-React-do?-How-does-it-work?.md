@@ -318,3 +318,59 @@ This code will show this in the browser:
 
 ![reactC-5](https://user-images.githubusercontent.com/50579850/99519423-28b75680-2992-11eb-84e0-a3c834d15382.png)
 
+
+But in a real-world-scenario we have an array dataset with all the data we want to use. So to use a data from an array, we can use this code:
+```js
+import React, { Component } from 'react'
+import { render } from 'react-dom'
+
+let bookList = [
+    {"title": "Davinci Code", "author": "Dan Brown", "pages": 364},
+    {"title": "Het Bernini Mysterie", "author": "Dan Brown", "pages": 412},
+    {"title": "Het Bernini Mysterie", "author": "Dan Brown", "pages": 412}
+]
+
+console.log('File is running');
+
+const Book = ({title, author, pages}) => {
+    return (
+        <section>
+            <h2>{title}</h2>
+            <p>By: {author}</p>
+            <p>Pages: {pages}</p>
+        </section>
+    )
+}
+
+const Library = ({books}) => {
+    return (
+        <div>
+            {books.map(
+                (book, i) => 
+                    <Book
+                        key={i} 
+                        title={book.title}
+                        author={book.author}
+                        pages={book.pages}/>
+            )
+            }
+        </div>
+    )
+}
+
+render(
+    <Library books={bookList} />,
+    document.getElementById('root')
+)
+```
+
+A few things about this new line of code:
+- There's made a new variable with all the data inside of it, just like a regular dataset. 
+- `const Book = ()` has stayed the same. This is because we still want the same elements to be visual in the browser.
+- The Higher Order Function `books.map()` is used to map each object in the bookList array.
+- The `key={i}` is used to prevent an error that says that each child in an array should have a unique "key" prop.
+
+## State
+Change the ... from a component to a ES6 class.
+
+This line of code is a true/false state: `{this.state.open ? "open" : "closed"}`. It actually says: if `this.state.open = true` then show "open", if not `:` return "closed"

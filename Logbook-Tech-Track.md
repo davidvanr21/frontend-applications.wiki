@@ -54,6 +54,7 @@ Today
 ## Monday 2 november
 - 
 
+# Functional Programming
 ## Week 2
 ### Friday 30 october
 Today I've updated my ReadME. It was all empty before so I put as much as possible in the file. 

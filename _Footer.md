@@ -1,3 +1,1 @@
-I'm a footer
-
-[This is a link]()
+Copyright 2020, David van Rumpt

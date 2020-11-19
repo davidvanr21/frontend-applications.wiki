@@ -364,7 +364,47 @@ So let's change the Y-value.
 
 There's no styling yet.
 
-[This](https://www.notion.so/barChartCode1-bba666b5032d45d1bed69f468d56be0a) is the total code that I have until now
+[This](https://www.notion.so/barChartCode1-bba666b5032d45d1bed69f468d56be0a) is the total code that I have until now:
+```jsx
+// import the d3 possibilities
+import { select, csv, scaleLinear, max, scaleBand } from 'd3';
+
+// Pick the SVG element from HTML
+const svg = select('svg');
+
+// Control the width and height with one variable
+const width = +svg.attr('width'); 
+const height = +svg.attr('height');
+
+const render = data => {
+  const xValue = d => d.population;
+  const yValue = d => d.country;
+  
+  const xScale = scaleLinear()
+  	.domain([0, max(data, xValue)])
+  	.range([0, width]);
+  
+  const yScale = scaleBand()
+  	.domain(data.map(yValue))
+  	.range([0, height]);
+  
+	svg.selectAll('rect').data(data)
+  .enter().append('rect')
+  	.attr('y', d => yScale(yValue(d)))
+  	.attr('width', d => xScale(xValue(d)))
+    .attr('height', yScale.bandwidth())
+};
+
+// Binnenhalen van CSV data
+csv('data.csv').then(data => {
+// Omzetten van strings naar numbers
+// vermenigvuldigen met 1.000 voor kloppende cijfers
+  data.forEach(d => {
+    d.population = +d.population * 1000;
+  });
+	render(data);
+});
+```
 
  
 

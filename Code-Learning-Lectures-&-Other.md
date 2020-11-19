@@ -355,5 +355,62 @@ Print in console: ik hou van code
 
 Return value
 
+# Lecture November 10 - by Danny
+
+Interactie in D3
+
+Algemene tips
+
+- Statische visualisatie moet vandaag af, dan willen we daarna interactie gaan toevoegen
+
+## Behandelen:
+
+- States
+- Events
+- Interaction
+- ~~Gotchas~~
+
+### States
+
+- Alles kan je met CSS manipuleren. Je kan hover, active en focus etc gewoon gebruiken
+- SVG elementen
+- Is wel een "goedkope" manier
+- ATTR gebruiken om te stylen
+- Titel en tekst aan SVG toevoegen
+
+### Events
+
+- Functies die we ook in javascript hebben gebruikt. Eventlistener > je kan referenen naar elementen
+- Combineren van functies, attr en CSS:
+
+![eventStyling](https://user-images.githubusercontent.com/50579850/99661407-14dc2500-2a64-11eb-9b49-27f28f497b4a.png)
+![eventStyling2](https://user-images.githubusercontent.com/50579850/99661413-160d5200-2a64-11eb-89cf-7473ff2af413.png)
+
+.transition( ) gebruiken voor auto-animate effect
+
+- Animation met D3.transition
+- Interpolate: als iets boven 5 is wordt het groen bijv
+- CSS cursors aanpassen voor duidelijk interactie gevoel
+
+# Lecture October 26 - by Danny
+
+**API** (Application Programming Interface): exposes data from a database & gives you a response.
+
+REST: Representational State Transfer > ontvangen we als JSON
+
+`SYNC` vs. `ASYNC`
+
+Kost tijd om data uit database te halen
+
+SYNC: allemaal achter elkaar
+
+ASYNC: trim> begint met laden van volgende data wanneer die van daarvoor nog bezig is
+
+Promises: van zichzelf async (can only succeed or fail *once*)
+
+ASYNC/AWAIT: alleen gebruiken als promise duidelijk is
+
+Error handling: make sure you handle errors
+
 # Terminology
 - `console printing` is logging code to the console.

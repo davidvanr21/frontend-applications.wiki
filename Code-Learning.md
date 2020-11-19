@@ -4,6 +4,6 @@ Alright. Talked to much here, but now you know some more about where I came from
 
 - [Lectures & Terminology]()
 - [freeCodeCamp](./Code-Learning-freeCodeCamp)
-- [FunFunFunction]()
+- [FunFunFunction](./Code-Learning-Fun-Fun-Function)
 - [D3]()
 - [React Course]()

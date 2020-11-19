@@ -8,6 +8,6 @@
 
 # Process
 
-[Logbook TechTrack](https://github.com/davidvanr21/frontend-applications/wiki/Logbook-Tech-Track)
+[Logbook TechTrack](./Logbook-Tech-Track)
 
 [Code learning](./Code-Learning)

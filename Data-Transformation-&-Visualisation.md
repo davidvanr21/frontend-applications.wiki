@@ -1,3 +1,12 @@
+# Used Data
+
+[This](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2) is the link to the data I used from the RDW open dataset. From this data I will use 2 variables:
+- Catalogusprijs (list price)
+- Datum eerste 
+
+To get some idea of the data I'm using, I used the visualiser inside the RDW website. First I was looking inside the list prices and saw directly that around 7 million cars have a undefined value. This is good to know because I will see a lot undefined values when I will start coding.
+
+# Data Transformation
 Some test code with beginning of good code
 
 ```jsx

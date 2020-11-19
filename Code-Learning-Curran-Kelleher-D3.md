@@ -155,3 +155,232 @@ const mouth = g.append('path')
         })
        )
 ```
+
+# Week 2
+
+## Why Visualize Data?
+
+Defining visualisation; computer-based visualization systems provide visual representaion of datasets designed to help people carry out tasks more effectively.
+
+Why: visualisation is 
+
+...
+
+## Making a Bar chart with D3 & SVG
+
+With making a bbar chart, I'm going to practise with D3 data joins, scales and axes. Also:
+
+- Representing a data table in JavaScript
+- Creating rectangles for each row
+- Using linear and band scales
+- The margin convention
+- Adding axes
+
+CSV stands for Comma Separated Value
+
+### Representing a data table in JavaScript
+
+Copied and paste the following small dataset in a data.csv file
+
+```jsx
+country,population
+China,1415046
+India,1354052
+United States,326767
+Indonesia,266795
+Brazil,210868
+Pakistan,200814
+Nigeria,195875
+Bangladesh,166368
+Russia,143965
+Mexico,130759
+```
+
+D3 has a function that is able to import a csv file:
+
+```jsx
+// import the d3 possibilities
+import { select, csv } from 'd3';
+
+csv('data.csv').then(data => {
+	console.log(data);
+});
+```
+
+Its a http request that loads the csv string from data.csv. It also makes it a array of object.
+
+But now the population object is a string, so to transform it to a number we can add the following line of code
+
+```jsx
+sv('data.csv').then(data => {
+// make it a number
+  data.forEach(d => {
+    d.population = +d.population;
+  });
+
+	console.log(data);
+});
+```
+
+### Creating rectangles for each row
+
+With the following codeline, we make all the rectangles
+
+```jsx
+const render = data => {
+	svg.selectAll('rect').data(data)
+  .enter().append('rect')
+  	.attr('width', 300)
+    .attr('height', 300)
+};
+```
+
+It will look like there's only 1 rectangle
+
+![rect1](https://user-images.githubusercontent.com/50579850/99662523-abf5ac80-2a65-11eb-9c8f-bb71e16ddcdf.png)
+
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/62e9e0cb-6e29-4e75-a4af-09a2416805e6/rect1.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/62e9e0cb-6e29-4e75-a4af-09a2416805e6/rect1.png)
+
+But when you open op the inspector, you can see that there is a rectangle for each object. The problem now is that they are having the exact same position values.
+
+![inspectorElements-sameWidth](https://user-images.githubusercontent.com/50579850/99662553-b4e67e00-2a65-11eb-96d5-07675a009840.png)
+
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bfbc56f7-93a4-450e-b765-f8a5e0ed59a6/inspector-elements.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bfbc56f7-93a4-450e-b765-f8a5e0ed59a6/inspector-elements.png)
+
+### Using linear and band scales
+
+The D3-function we're going to add in the import code-line is: scaleLiner
+
+<img width="1475" alt="scaleLinear" src="https://user-images.githubusercontent.com/50579850/99662610-c6c82100-2a65-11eb-9da8-5f388b493b1b.png">
+
+Domain: Data space
+
+Range: Screen space
+
+**D3 "max"-function**
+
+I also import "max" which is a D3-function that automatically generates the heighest number for example.
+
+```jsx
+const xScale = scaleLinear()
+  .domain([0, max(data, d => d.population)]);
+
+console.log(xScale.domain())
+
+// console print: [0, 1415046000]
+// it will print the minimum that we've set and the max of the data from the csv file
+```
+
+Now at the .range( ) to give an ratio to the charts 
+
+```jsx
+const render = data => {
+  const xScale = scaleLinear()
+  	.domain([0, max(data, d => d.population)])
+  	.range([0, width]);
+
+console.log(xScale.range())
+
+// console print: [0, 950]
+```
+
+It has to start at zero with a bar chart and we can add "width" to give it the scale we gave to that variable.
+
+⇒ is one row
+
+Now, we want each bar to have it's own width that scales correct with the data from the CSV file. 
+
+```jsx
+// previous code
+
+svg.selectAll('rect').data(data)
+  .enter().append('rect')
+  	.attr('width', 300)
+    .attr('height', 300)
+```
+
+```jsx
+// new code
+
+svg.selectAll('rect').data(data)
+  .enter().append('rect')
+  	.attr('width', d => xScale(d.population))
+    .attr('height', 300)
+```
+
+So in this code, we don't want a fixed width but a width that is adjusting to the range.
+
+![inspectorElements-individualWidth](https://user-images.githubusercontent.com/50579850/99662876-21617d00-2a66-11eb-9b06-bd61ce4454ce.png)
+
+Now we want the bars to have a better position so you can each individual.
+
+We add the "scaleband" D3-function to do this
+
+<img width="500" alt="bandScale" src="https://user-images.githubusercontent.com/50579850/99662919-2faf9900-2a66-11eb-8fc4-071c7d725b71.png">
+
+Here we want our domain to be our country. So we let him map each row looking for the value in the object "country"
+
+```jsx
+const yScale = scaleBand()
+  	.domain(data.map(d => d.country))
+  
+  console.log(yScale.domain());
+
+// Consolte print: "China", "India", "United States" etc.
+```
+
+Also the heights need to be adjusting to the given value. It doesn't be fixed.
+
+```jsx
+svg.selectAll('rect').data(data)
+  .enter().append('rect')
+  	.attr('width', d => xScale(d.population))
+    .attr('height', 300)
+```
+
+So we change the value of 300 in the codeline to:
+
+```jsx
+.attr('height', yScale.bandwidth())
+```
+
+Bandwith is the width of each bar individual. Now we have all the individual lines, but they still have the exact same Y-position.
+
+<img width="500" alt="barchartLine" src="https://user-images.githubusercontent.com/50579850/99663048-55d53900-2a66-11eb-82cb-4012da8ee498.png">
+So let's change the Y-value. 
+
+```jsx
+// svg.selectAll('rect').data(data)
+//  .enter().append('rect')
+  	.attr('y', d => yScale(d.country))
+//  	.attr('width', d => xScale(d.population))
+//    .attr('height', yScale.bandwidth())
+};
+```
+
+![barChart](https://user-images.githubusercontent.com/50579850/99663141-730a0780-2a66-11eb-83df-90c8a9517ada.png)
+
+There's no styling yet.
+
+[This](https://www.notion.so/barChartCode1-bba666b5032d45d1bed69f468d56be0a) is the total code that I have until now
+
+ 
+
+### The margin convention
+
+Adding axes
+
+const yAxis = axisLeft(yScale);
+
+yAxis(g.append('g'));
+
+g.append('g').call(axisLeft(yScale));
+
+const yScale = scaleBand()
+.domain(data.map(yValue))
+.range([0, innerHeight])
+.padding(.1);
+
+Add padding for space between the bars

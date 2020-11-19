@@ -3,7 +3,7 @@ This wiki contains my process of the Tech Track I followed from October 19th til
 Alright. Talked to much here, but now you know some more about where I came from. Let's now dive into my work from the past 6 weeks.
 
 - [Lectures & Terminology]()
-- [freeCodeCamp]()
+- [freeCodeCamp](./Code-Learning-freeCodeCamp)
 - [FunFunFunction]()
 - [D3]()
 - [React Course]()

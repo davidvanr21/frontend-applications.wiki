@@ -80,8 +80,6 @@ Today I almost finished the freeCodeCamp about the basics of JavaScript. It took
 Today was a good day. The day started with a live coding lesson from Laurens which was very useful. In VizHub he wrote the code and I was trying to type the same code in my Notion. I wrote annotations next to it and information that helped me with understanding the code. The most important lesson is ordening of the code. It's very clear for other people who are watching your code that you put the functions at the bottom and call them at the top of your project. This way the viewer can dive into the code whether he wants it or not. 
 Next I've been busy with exercises from freeCodeCamp. I've decided to start with "the basics of JavaScript" so I have a clear vision in the code and don't stuck on the basic elements. Much stuff is very logic, but it feels good to go back to the basics. When I'm finished with this course, I want to start with the course that is focused on working with data.
 
-Click here to see the page with al the stuff from Laurens his live-coding lesson and click [here](https://github.com/davidvanr21/functional-programming/wiki/freeCodeCamp) to watch the things I've learned from [freeCodeCamp](https://www.freecodecamp.org/learn/).
-
 ### Monday 26 October
 Today was not a very productive day. In the morning I followed the class from Danny about API's, sync and async. This was very difficult for me and hard to follow. At the begin of the afternoon, I had some problems with the studenthouse I'm living in, so that took all my time from the rest of the day.
 

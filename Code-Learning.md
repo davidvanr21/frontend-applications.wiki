@@ -687,7 +687,6 @@ Feedback Sam
 
 # FunFunFunction
 
-# Fun Fun Function training
 ## Overall
 In this videos we will practise with a few different Higher Order Functions
 - [Part 1](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function/_edit#part-1---filter) is about "filter" and "reject" (and find)

@@ -9,6 +9,12 @@ Get to know my process by reading my logbook separated for each week.
 
 # Frontend Applications
 ## Week 6
+### Tuesday 25 November
+Today I finished the presentation for the client. I'm very happy with the final result and now I have time to look at my code again. Because I'm behind at completing all the different rubrics, I'm going to focus only on Functional Programming. That's the thing we've been busy with the last couple of weeks so I hope I can apply this aspect on my own project.
+
+### Monday 24 November
+Today I made a big step in making the presentation for the _Volkskrant_. I decided to make it in Adobe XD because that is a tool that I work with very often. In my presentation I show what can be possible in the subject I have chosen. It think it is very useful to make a clear context around the visuals and because I can not show any visualised code, I can show this presentation in a clear way.
+
 ## Week 5
 ### Wednesday 18 November
 Today I worked out some more exercises from the React-course I'm following. It challenged me in very different aspects and it was very interesting to investigate the working on React. Today I worked out the part from [LINK NOT WORKING YET]() to [LINK NOT WORKING YET](). I noticed that I needed variety again so I started working on my wiki. For Functional Programming, as well as Frontend Data, the grade I got was a 1,0, so I want to have a good plan and clear wiki for the final assessment.

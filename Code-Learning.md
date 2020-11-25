@@ -2,7 +2,7 @@ As you have read on the homepage, I came from nothing when talking about code. I
 
 - [Lectures & Other](#lectures--other)
 - [freeCodeCamp](#freecodecamp)
-- [FunFunFunction](./Code-Learning-Fun-Fun-Function)
+- [FunFunFunction](#funfunfunction)
 - [Curran Kelleher D3](#curran-kelleher-d3)
 - [React Course](#react)
 

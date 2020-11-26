@@ -1,5 +1,7 @@
 _This page will partly be in Dutch because my client is a newspaper from The Netherlands. I will have my final assessment in Dutch and therefore I need to have Dutch research questions._
 
+On this page my process of concept is visible. I first made my [first concept](#concept-v10), then I presented my concept throughout [a pitch](#volkskrant-pitch) for the Volkskrant and after that I've made my [second and last version of my concept](#concept-v20).
+
 # "Cars in the city"
 At the beginning of the project we've got a talk form Joris Tieleman en Xander van Uffelen. They both work at the Volkskrant and explained the concept of the project to us. "Cars in the city" is the subject we're going to focus on the coming weeks. With different kinds of data we are going to make a visualisation with interesting relations between several variables. 
 
@@ -34,6 +36,15 @@ I was looking for data in the RDW-dataset first.
 - RDW parking data [general](https://opendata.rdw.nl/browse?category=Parkeren)
 - [License plate](https://opendata.rdw.nl/Voertuigen/RDW-kenteken-verwerking/d4mv-vhzc) data
 
+Some recent articles I've founded the subject:
+- [Files verdwijnen als sneeuw voor de zon](https://www.ad.nl/auto/coronacrisis-doet-files-verdwijnen-als-sneeuw-voor-de-zon~a94246ef/)
+- [A13 drukste rijksweg](https://www.cbs.nl/nl-nl/nieuws/2017/15/a13-blijft-drukste-rijksweg#:~:text=11%2D4%2D2017%2002%3A,over%20de%20periode%202011%2D2016)
+- [De drukste rijkswegen van Nederland](https://de6.nl/de-6-drukste-rijkswegen-van-nederland/)
+
+Parking tickets:
+- [27 miljoen verkeersovertredingen](https://www.cjib.nl/nieuws/bijna-27-miljoen-verkeersovertredingen-tweede-tertiaal-2020)
+- [Passagiersgegevens](https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/internationaal-gegevensverkeer/passagiersgegevens)
+
 I did not find something useful, so I was searching in [CBS](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS) and another resource I've fount was on the [Nationaal Dataportaal Wegverkeer](http://opendata.ndw.nu/).
 
 Finally I asked the "data-inzicht" channel if anyone have seen some data on this subject, but Laurens reacted that it is maybe a subject that is too private. Because I didn't find any data, I also think it's not public data and I can not work with it. Now I'm going to do some research about the 2nd subject.
@@ -51,45 +62,9 @@ I'm going to look for interesting variables in the given RDW-dataset to find som
 - 7974 parkeergelegenheden totaal in de dataset (dynamische)
 - Het meest voorkomende probleem van een auto tijdens een keuring door de RDW is een kofferbak die niet goed open en dicht kan. 
 
-Noodplan voor concept:
-
-- Variabelen inzien bij RDW en dan leuke combi's vinden
-
 ## Pitch Volkskrant
-Pitch Volkskrant
+How does the amount of cars effect the capacity and amount of the parking garages in The Netherlands.
 
-Hebben steden genoeg parkeerplaatsen voor  hun aantal auto's?
-
-Variabelen nodig: 
-
-Opkomst parkeergarages: een visualisatie waarin te zien is hoe er tussen 2000 en 2020 parkeergarages zijn bijgekomen in steden. Combineren met de totaal aantal auto's in Nederland.
-
-Artikelen
-
-[https://www.ad.nl/auto/coronacrisis-doet-files-verdwijnen-als-sneeuw-voor-de-zon~a94246ef/](https://www.ad.nl/auto/coronacrisis-doet-files-verdwijnen-als-sneeuw-voor-de-zon~a94246ef/)
-
-[https://www.cbs.nl/nl-nl/nieuws/2017/15/a13-blijft-drukste-rijksweg#:~:text=11-4-2017 02%3A,over de periode 2011-2016](https://www.cbs.nl/nl-nl/nieuws/2017/15/a13-blijft-drukste-rijksweg#:~:text=11%2D4%2D2017%2002%3A,over%20de%20periode%202011%2D2016).
-
-[https://de6.nl/de-6-drukste-rijkswegen-van-nederland/](https://de6.nl/de-6-drukste-rijkswegen-van-nederland/)
-
-overtredingen
-
-[https://www.cjib.nl/nieuws/bijna-27-miljoen-verkeersovertredingen-tweede-tertiaal-2020](https://www.cjib.nl/nieuws/bijna-27-miljoen-verkeersovertredingen-tweede-tertiaal-2020)
-
-[https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/internationaal-gegevensverkeer/passagiersgegevens](https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/internationaal-gegevensverkeer/passagiersgegevens)
-
-CONEPT v220
-
-Ik kwam erachter dat mijn code niet zo handg was omdat ik het echt overe en bepald etijd wilde vereijken ,m aar di edta had ik niet tot mijn beschikking
-
-Dus ik gooi mijn concept over een andere boeg en ga kijken naar de jkeuren van auto's
-
-Ik wil dit in een bepaald eprijscategorie doen
-
-Ik zie
-
-
-## Volkskrant Pitch
 The day of the pitch, I decided to make a digital sketch of my ideas of my concept. I've put them in a short presentation which you can follow here.
 
 <img src="https://github.com/davidvanr21/frontend-data/blob/main/documentFiles/volkskrant-pitch/slides/volkskrantPitch-slide1.png" alt="slide1" width="whatever" height="300">
@@ -129,4 +104,4 @@ p
 p
 
 ## Concept V2.0
-I've decided to make a new concept because the data did not match my expectations. So I've decided to come up with a new concept and a new research question. My new subject is about the 
+I've decided to make a new concept because the data did not match my expectations. I would like to make a visualisation of the difference between a few So I've decided to come up with a new concept and a new research question. My new subject is about the 

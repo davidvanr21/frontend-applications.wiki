@@ -1,6 +1,6 @@
 _This page will partly be in Dutch because my client is a newspaper from The Netherlands. I will have my final assessment in Dutch and therefore I need to have Dutch research questions._
 
-On this page my process of concept is visible. I first made my [first concept](#concept-v10), then I presented my concept throughout [a pitch](pitch-volkskrant) for the Volkskrant and after that I've made my [second and last version of my concept](#concept-v20).
+On this page my process of concept is visible. I first made my [first concept](#concept-v10), then I presented my concept throughout [a pitch](#pitch-volkskrant) for the Volkskrant and after that I've made my [second and last version of my concept](#concept-v20).
 
 # "Cars in the city"
 At the beginning of the project we've got a talk form Joris Tieleman en Xander van Uffelen. They both work at the Volkskrant and explained the concept of the project to us. "Cars in the city" is the subject we're going to focus on the coming weeks. With different kinds of data we are going to make a visualisation with interesting relations between several variables. 

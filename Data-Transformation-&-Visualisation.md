@@ -1,3 +1,17 @@
+## Resources:
+
+RDW
+
+- [Capacity](https://dev.socrata.com/foundry/opendata.rdw.nl/b3us-f26s) of parkingplaces
+
+Overheid: [https://data.overheid.nl/datasets?facet_classification[0]=national_coverage&sort=sys_modified desc&facet_theme[0]=http%3A//standaarden.overheid.nl/owms/terms/Verkeer_(thema)](https://data.overheid.nl/datasets?facet_classification%5B0%5D=national_coverage&sort=sys_modified%20desc&facet_theme%5B0%5D=http%3A//standaarden.overheid.nl/owms/terms/Verkeer_%28thema%29)
+
+CBS: [https://opendata.cbs.nl/statline/#/CBS/en/navigatieScherm/thema](https://opendata.cbs.nl/statline/#/CBS/en/navigatieScherm/thema)
+
+[https://docs.google.com/spreadsheets/d/1NtJCWFFtU9uT7gTxwtwLk92W4K0QROnn3d8jaVOUew0/edit#gid=0](https://docs.google.com/spreadsheets/d/1NtJCWFFtU9uT7gTxwtwLk92W4K0QROnn3d8jaVOUew0/edit#gid=0)
+
+API bij ANWB checken voor drukte op wegen > files 
+
 Data van CBS inladen: [https://vizhub.com/Razpudding/5fd132d0c65d4df3b92a116833f1259e?edit=files&file=index.js](https://vizhub.com/Razpudding/5fd132d0c65d4df3b92a116833f1259e?edit=files&file=index.js)
 
 # Used Data

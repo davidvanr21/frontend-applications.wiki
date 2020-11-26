@@ -47,32 +47,16 @@ Usefull resources:
 
 I'm going to look for interesting variables in the given RDW-dataset to find some relations between them. Maybe I will come up with a concept faster.
 
-# Data inzichten
-
+**Random data inzichten:**
 - 7974 parkeergelegenheden totaal in de dataset (dynamische)
-- Het meest voorkomende probleem van een auto tijdens een keuring door de RDW is een kofferbak die niet goed open en dicht kan.
-
-## Resources:
-
-RDW
-
-- [Capacity](https://dev.socrata.com/foundry/opendata.rdw.nl/b3us-f26s) of parkingplaces
-
-Overheid: [https://data.overheid.nl/datasets?facet_classification[0]=national_coverage&sort=sys_modified desc&facet_theme[0]=http%3A//standaarden.overheid.nl/owms/terms/Verkeer_(thema)](https://data.overheid.nl/datasets?facet_classification%5B0%5D=national_coverage&sort=sys_modified%20desc&facet_theme%5B0%5D=http%3A//standaarden.overheid.nl/owms/terms/Verkeer_%28thema%29)
-
-CBS: [https://opendata.cbs.nl/statline/#/CBS/en/navigatieScherm/thema](https://opendata.cbs.nl/statline/#/CBS/en/navigatieScherm/thema)
-
-[https://docs.google.com/spreadsheets/d/1NtJCWFFtU9uT7gTxwtwLk92W4K0QROnn3d8jaVOUew0/edit#gid=0](https://docs.google.com/spreadsheets/d/1NtJCWFFtU9uT7gTxwtwLk92W4K0QROnn3d8jaVOUew0/edit#gid=0)
-
-API bij ANWB checken voor drukte op wegen > files 
-
-Files 
+- Het meest voorkomende probleem van een auto tijdens een keuring door de RDW is een kofferbak die niet goed open en dicht kan. 
 
 Noodplan voor concept:
 
 - Variabelen inzien bij RDW en dan leuke combi's vinden
 
-Presentatie volkskrant:
+## Pitch Volkskrant
+Pitch Volkskrant
 
 Hebben steden genoeg parkeerplaatsen voor  hun aantal auto's?
 
@@ -143,3 +127,6 @@ p
 <img src="https://github.com/davidvanr21/frontend-data/blob/main/documentFiles/volkskrant-pitch/slides/volkskrantPitch-slide9.png" alt="slide9" width="whatever" height="300">
 
 p
+
+## Concept V2.0
+I've decided to make a new concept because the data did not match my expectations. So I've decided to come up with a new concept and a new research question. My new subject is about the 

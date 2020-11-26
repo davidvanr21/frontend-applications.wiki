@@ -63,7 +63,7 @@ I'm going to look for interesting variables in the given RDW-dataset to find som
 - Het meest voorkomende probleem van een auto tijdens een keuring door de RDW is een kofferbak die niet goed open en dicht kan. 
 
 ## Pitch Volkskrant
-How does the amount of cars effect the capacity and amount of the parking garages in The Netherlands.
+> How does the amount of cars effect the capacity and amount of the parking garages in The Netherlands.
 
 The day of the pitch, I decided to make a digital sketch of my ideas of my concept. I've put them in a short presentation which you can follow here.
 
@@ -73,11 +73,11 @@ I began with referring to 'destadgroeit.nl' where you can see the upcoming build
 
 <img src="https://github.com/davidvanr21/frontend-data/blob/main/documentFiles/volkskrant-pitch/slides/volkskrantPitch-slide2.png" alt="slide2" width="whatever" height="300">
 
-p
+Then I presented my research question and told my vision behind this question.
 
 <img src="https://github.com/davidvanr21/frontend-data/blob/main/documentFiles/volkskrant-pitch/slides/volkskrantPitch-slide3.png" alt="slide3" width="whatever" height="300">
 
-p
+I've presented two different kinds 
 
 <img src="https://github.com/davidvanr21/frontend-data/blob/main/documentFiles/volkskrant-pitch/slides/volkskrantPitch-slide4.png" alt="slide4" width="whatever" height="300">
 
